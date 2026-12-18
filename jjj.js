@@ -5,6 +5,7 @@ function N() {
   const dd = String(d.getDate()).padStart(2, "0");
   return `${yyyy}-${mm}-${dd}`;
 }
+
 function W(d) {
   const date = d instanceof Date ? d : new Date(d);
   if (isNaN(date.getTime())) return "";
@@ -18,6 +19,7 @@ function W(d) {
 
   return `${yyyy}-${mm}-${dd}(${weekday})`;
 }
+
 function T(d) {
   const date = d ? (d instanceof Date ? d : new Date(d)) : new Date();
   if (isNaN(date.getTime())) return "";
