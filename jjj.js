@@ -18,3 +18,13 @@ function W(d) {
 
   return `${yyyy}-${mm}-${dd}(${weekday})`;
 }
+function T(d) {
+  const date = d ? (d instanceof Date ? d : new Date(d)) : new Date();
+  if (isNaN(date.getTime())) return "";
+
+  const hh = String(date.getHours()).padStart(2, "0");
+  const mm = String(date.getMinutes()).padStart(2, "0");
+  const ss = String(date.getSeconds()).padStart(2, "0");
+
+  return `${hh}:${mm}:${ss}`;
+}
